@@ -1,0 +1,6 @@
+# Veritabanı ve öğrenci fotoğrafları GitHub'a yüklenmesin
+*.db
+*.jpg
+*.jpeg
+*.png
+__pycache__/
