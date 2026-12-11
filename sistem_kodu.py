@@ -45,6 +45,11 @@ class OgrenciKayitSistemi(tk.Tk):
         if 'foto_yolu' not in kolonlar:
             self.cursor.execute('ALTER TABLE Ogrenciler ADD COLUMN foto_yolu TEXT')
             self.conn.commit()
+        # Sonradan eklenen alanlar yoksa ekle (yeni veritabanında da kayıt çalışsın)
+        for kolon in ('sevdigi_ders', 'sevmedigi_ders', 'kulup', 'aciklama'):
+            if kolon not in kolonlar:
+                self.cursor.execute(f'ALTER TABLE Ogrenciler ADD COLUMN {kolon} TEXT')
+        self.conn.commit()
 
     def _build_main_menu(self):
         for widget in self.winfo_children():
