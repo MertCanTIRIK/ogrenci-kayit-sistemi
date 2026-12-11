@@ -4,3 +4,6 @@
 *.jpeg
 *.png
 __pycache__/
+
+# README ekran görüntüleri yüklenebilir
+!docs/ekran-goruntuleri/*.png
