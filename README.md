@@ -48,7 +48,7 @@ Program ilk açıldığında çalıştığı klasörde `kayitlar.db` dosyasını
 
 ### Kurulum
 ```bash
-pip install pillow
+pip install -r requirements.txt
 python sistem_kodu.py
 ```
 
@@ -81,7 +81,7 @@ On first launch the app creates `kayitlar.db` and the `Ogrenciler` table next to
 
 ### Getting started
 ```bash
-pip install pillow
+pip install -r requirements.txt
 python sistem_kodu.py
 ```
 
